@@ -2,6 +2,7 @@ QuizApp
 A simple DSA Quiz App built with React and Vite.
 The app presents randomized multiple-choice questions, tracks answers, includes a timer for each question, and shows results at the end.
 
+-----------------------------------------------------------------------------------------------------------------------------------------------
 Features:
   -Randomized (shuffled) quiz questions every time the quiz starts.
   -Timer for each question (20 seconds per question).
@@ -9,7 +10,8 @@ Features:
   -Progress bar showing quiz completion.
   -Final results with score and correct/incorrect answers.
   -Simple, responsive UI using React functional components.
-  
+
+--------------------------------------------------------------------------------------------------------------------------------------------------
 Installation
  1.Clone the repository
  2.git clone https://github.com/Kalpchaurasiya/QuizApp.git
@@ -21,10 +23,12 @@ Installation
  6.Open in browser
  7.The app will run at: http://localhost:5173/
 
+---------------------------------------------------------------------------------------------------------------------------------------------------
 Build for Production
   1.npm run build  //This will create a dist/ folder ready for deployment.
   2.Deploy using Vercel, Netlify, or GitHub Pages.
-  
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
 Usage:
 1.Click Start Quiz to begin.
 2.Select an answer for each question.
@@ -33,6 +37,7 @@ Usage:
 5.On the last question, Next changes to Finish.
 6.Final page shows your score and correct answers.
 
+----------------------------------------------------------------------------------------------------------------------------------------------------
 Tech Stack:
 1.React (Functional Components + Hooks)
 2.Vite
@@ -42,6 +47,7 @@ Tech Stack:
  useState → For managing quiz state, answers, current question, timer, and results.
  useEffect → For the timer countdown and handling automatic question progression.
 
+----------------------------------------------------------------------------------------------------------------------------------------------------
 Demo:
 You can access the live demo here:
 https://quiz-app-gamma-five-53.vercel.app
